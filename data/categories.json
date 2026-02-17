@@ -1,0 +1,37 @@
+[
+  {
+    "id": "naturaleza-flores",
+    "name": "Naturaleza y Flores",
+    "description": "Vestidos inspirados en jardines y naturaleza",
+    "icon": "fas fa-leaf",
+    "dataFile": "data/naturaleza-flores.json"
+  },
+  {
+    "id": "paisajes-horizontes",
+    "name": "Paisajes y Horizontes",
+    "description": "Diseños inspirados en atardeceres y paisajes",
+    "icon": "fas fa-cloud-sun",
+    "dataFile": "data/paisajes-horizontes.json"
+  },
+  {
+    "id": "gala-elegancia",
+    "name": "Gala y Elegancia",
+    "description": "Vestidos sofisticados para eventos especiales",
+    "icon": "fas fa-gem",
+    "dataFile": "data/gala-elegancia.json"
+  },
+  {
+    "id": "peliculas",
+    "name": "Inspiración de Películas",
+    "description": "Vestidos inspirados en personajes de películas",
+    "icon": "fas fa-film",
+    "dataFile": "data/peliculas.json"
+  },
+  {
+    "id": "otros-disenos",
+    "name": "Otros Diseños",
+    "description": "Diseños variados y creativos",
+    "icon": "fas fa-palette",
+    "dataFile": "data/otros-disenos.json"
+  }
+]

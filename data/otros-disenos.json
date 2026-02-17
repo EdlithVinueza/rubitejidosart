@@ -1,0 +1,44 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Pasión Tejida Amor",
+      "shortDescription": "Rojo pasión en una pieza",
+      "description": "Vestido de pieza única en rojo vibrante. Un diseño continuo que transmite calidez y elegancia artesanal.",
+      "colors": ["#DC143C"],
+      "price": 8.00,
+      "image": "images/otros_disenos/pasion-tejida-amor.jpg",
+      "featured": false
+    },
+    {
+      "id": 2,
+      "name": "Vestido Amarillo",
+      "shortDescription": "Elegancia crema continua",
+      "description": "Vestido de una sola pieza en tono amarillo crema. Tejido artesanal con falda de gran volumen y textura.",
+      "colors": ["#FFFACD"],
+      "price": 8.00,
+      "image": "images/otros_disenos/vestido-amarillo.jpg",
+      "featured": false
+    },
+    {
+      "id": 3,
+      "name": "Vestido de Verde",
+      "shortDescription": "Menta fresca artesanal",
+      "description": "Diseño integral en verde menta tejido a mano. Una sola pieza con cuello en V y falda de amplio vuelo.",
+      "colors": ["#AAF0D1"],
+      "price": 8.00,
+      "image": "images/otros_disenos/vestido-verde.jpg",
+      "featured": false
+    },
+    {
+      "id": 4,
+      "name": "Diferentes Variedades",
+      "shortDescription": "Franjas de color tejidas",
+      "description": "Vestido único de tejido continuo con franjas en tonos pastel y falda rosada. Creatividad en una sola pieza.",
+      "colors": ["#FFB6C1", "#E0FFFF", "#F0FFF0"],
+      "price": 8.00,
+      "image": "images/otros_disenos/vestido-variedades.jpg",
+      "featured": false
+    }
+  ]
+}

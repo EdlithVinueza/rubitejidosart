@@ -1,0 +1,44 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Cielo de Atardecer",
+      "shortDescription": "Azul y blanco continuo",
+      "description": "Vestido de una sola pieza en tonos azul, celeste y blanco. Diseño integral que evoca la pureza del cielo.",
+      "colors": ["#0000FF", "#87CEEB", "#FFFFFF"],
+      "price": 8.00,
+      "image": "images/paisajes_horizontes/cielo-atardecer.jpg",
+      "featured": true
+    },
+    {
+      "id": 2,
+      "name": "Destello de Horizonte de Mar Azul",
+      "shortDescription": "Esencia marina en azul",
+      "description": "Pieza única tejida en azul y celeste con detalles blancos. Un solo tejido que captura el horizonte marino.",
+      "colors": ["#0000FF", "#87CEEB", "#FFFFFF"],
+      "price": 8.00,
+      "image": "images/paisajes_horizontes/horizonte-mar-azul.jpg",
+      "featured": true
+    },
+    {
+      "id": 3,
+      "name": "Dulce Atardecer",
+      "shortDescription": "Azul oscuro integral",
+      "description": "Elegante vestido de una sola pieza en azul oscuro. Tejido continuo con textura artesanal y estilo sobrio.",
+      "colors": ["#203375"],
+      "price": 8.00,
+      "image": "images/paisajes_horizontes/dulce-atardecer.jpg",
+      "featured": false
+    },
+    {
+      "id": 4,
+      "name": "Verano Amanecer",
+      "shortDescription": "Contraste azul y rosado",
+      "description": "Vestido de pieza única que combina azul oscuro y rosado. Diseño tejido sin costuras, moderno y vibrante.",
+      "colors": ["#000055", "#FF69B4"],
+      "price": 8.00,
+      "image": "images/paisajes_horizontes/verano-amanaecer.jpg",
+      "featured": false
+    }
+  ]
+}

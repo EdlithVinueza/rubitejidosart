@@ -1,0 +1,59 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Realeza Princesa Anneliese",
+      "shortDescription": "Inspiración La Princesa y la Plebeya",
+      "description": "Vestido de una sola pieza en rosa y blanco, inspirado en Anneliese de Barbie. Elegancia real tejida a mano.",
+      "colors": ["#FFB6C1", "#FFFFFF"],
+      "price": 8.00,
+      "image": "images/peliculas/barbie-princesa-anneliese.jpg",
+      "featured": true,
+      "available": true
+    },
+    {
+      "id": 2,
+      "name": "Esperanza Real de Erika",
+      "shortDescription": "Estilo Erika: La Princesa y la Plebeya",
+      "description": "Diseño integral en azul oscuro y blanco basado en Erika de Barbie. Sencillez y elegancia en un solo tejido.",
+      "colors": ["#00008B", "#FFFFFF"],
+      "price": 8.00,
+      "image": "images/peliculas/barbie-esperanza-real-de-erika.jpg",
+      "featured": false,
+      "available": true
+    },
+    {
+      "id": 3,
+      "name": "Encanto de la Realeza",
+      "shortDescription": "Las 12 Princesas Bailarinas",
+      "description": "Vestido único en rojo y negro inspirado en Barbie y las 12 Princesas Bailarinas. Pasión y gracia tejida.",
+      "colors": ["#FF0000", "#000000"],
+      "price": 8.00,
+      "image": "images/peliculas/barbie-encanto-de-la-realeza.jpg",
+      "featured": true,
+      "available": true
+    },
+    {
+      "id": 4,
+      "name": "Vestido Azul de Frozen",
+      "shortDescription": "Inspiración Frozen de Disney",
+      "description": "Traje de una pieza en azul marino con bordes blancos, inspirado en Frozen. Captura la magia del hielo tejido.",
+      "colors": ["#000080", "#FFFFFF"],
+      "price": 8.00,
+      "image": "images/peliculas/frozen-vestido-azul-oscuro.jpg",
+      "featured": true,
+      "available": true
+    },
+    {
+      "id": 5,
+      "name": "Huntrix",
+      "shortDescription": "K-pop Demon Hunters",
+      "description": "Conjunto integral en blanco y negro inspirado en Demon Hunters. Estilo urbano y moderno en una sola pieza.",
+      "colors": ["#000000", "#FFFFFF"],
+      "price": 8.00,
+      "image": "images/peliculas/huntrix-ropa-sencilla.jpg",
+      "featured": true,
+      "available": true
+    }
+  ]
+}

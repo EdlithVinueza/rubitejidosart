@@ -1,0 +1,59 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Gala Imperial",
+      "shortDescription": "Elegancia imperial tejida",
+      "description": "Vestido de gala con cuello halter y calados artesanales. Sofisticación real para eventos de etiqueta.",
+      "colors": ["#DC143C"],
+      "price": 8.00,
+      "image": "images/gala_elegancia/gala-imperial.jpg",
+      "featured": true,
+      "available": true
+    },
+    {
+      "id": 2,
+      "name": "Vestido Rojo de Gala",
+      "shortDescription": "Impactante rojo carmesí",
+      "description": "Diseño vibrante con falda en relieve. Una pieza artesanal de alto impacto para brillar en la alfombra roja.",
+      "colors": ["#DC143C"],
+      "price": 8.00,
+      "image": "images/gala_elegancia/rojo-gala.jpg",
+      "featured": true,
+      "available": true
+    },
+    {
+      "id": 3,
+      "name": "Gala de Otoño",
+      "shortDescription": "Tonos cálidos y naturales",
+      "description": "Tejido denso en tono chocolate y corte clásico. Elegancia atemporal inspirada en la calidez del otoño.",
+      "colors": ["#8B4513"],
+      "price": 8.00,
+      "image": "images/gala_elegancia/gala-otono.jpg",
+      "featured": false,
+      "available": true
+    },
+    {
+      "id": 4,
+      "name": "Palacio Perla",
+      "shortDescription": "Fantasía pastel asimétrica",
+      "description": "Cuerpo menta y falda multicolor en degradado. Un diseño mágico que evoca la suavidad de pétalos tejidos.",
+      "colors": ["#98FFED", "#FFD1DC", "#FFFFE0"],
+      "price": 8.00,
+      "image": "images/gala_elegancia/palacio-perla.jpg",
+      "featured": false,
+      "available": true
+    },
+    {
+      "id": 5,
+      "name": "Gala de Oficina",
+      "shortDescription": "Estilo corporativo chic",
+      "description": "Diseño strapless en azul noche con textura rica. El equilibrio perfecto entre profesionalismo y distinción.",
+      "colors": ["#000080"],
+      "price": 8.00,
+      "image": "images/gala_elegancia/gala-oficina.jpg",
+      "featured": true,
+      "available": true
+    }
+  ]
+}
